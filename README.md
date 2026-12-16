@@ -51,7 +51,7 @@ Use even light without glare. For first recognition, hold each card still and cl
 
 ## Build and verify
 
-- `npm run build` generates static files in `dist/`. Serve its contents at `https://ayebear.com/scavenger-hunt-2026/` with a directory redirect for the QR URL without the trailing slash.
+- Pushes to `main` run the tests and deploy `dist/` to [GitHub Pages](https://ayebear.com/scavenger-hunt-2026/). Keep the Pages source set to **GitHub Actions** and the custom domain blank so the project inherits `ayebear.com`. To reproduce the deployment build locally, run `npm run build -- --base=/scavenger-hunt-2026/`.
 - `npm run cards` regenerates the card PDF with its QR cover and the nine matching PNGs in `public/targets/`. Keep them together. `TRACKER_INCHES` in `src/consts.js` supplies the image width to both the PDF generator and WebXR. Regenerate the PDF after changing it.
 - `npm test` checks reachable states, reversals, hint progression and contact timing.
 - `npm run test:browser` builds the site and checks the printed markers, the QR code, embedded reference pixels, simulated XR poses, automatic and tap-to-start entry, save and reset. Requires Chromium and Poppler's `pdfinfo`, `pdftoppm` and `pdfimages`. Set `CHROMIUM` if the browser is elsewhere than `/usr/bin/chromium`.
