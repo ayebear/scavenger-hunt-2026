@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#061819">
+<link rel="icon" href="data:,">
+<title>Winter Forge</title>
+<link rel="stylesheet" href="./src/game.css">
+</head>
+<body>
+<canvas id="world"></canvas>
+<button id="start" aria-label="Open AR camera" disabled>
+  <svg viewBox="0 0 48 48" aria-hidden="true"><path d="M5 17Q5 13 9 13H15L19 8H29L33 13H39Q43 13 43 17V35Q43 39 39 39H9Q5 39 5 35Z"/><circle cx="24" cy="25" r="9"/><path d="M36 18h1"/></svg>
+</button>
+<p id="error" role="alert"></p>
+<section id="game" hidden>
+  <svg id="rewind" role="img" aria-label="Rewinding" viewBox="0 0 104 60"><path d="M50 5L6 30L50 55Z M98 5L54 30L98 55Z"/></svg>
+  <button id="back" aria-label="Exit AR"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6L18 18M6 18L18 6"/></svg></button>
+  <button id="reset" aria-label="Restart hunt"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 10a8 8 0 1 1 1 7M4 4v6h6"/></svg></button>
+  <button id="hints" aria-label="Move hints" aria-pressed="false">?</button>
+  <div id="restart" role="dialog" aria-modal="true" aria-labelledby="question" hidden>
+    <div>
+      <strong id="question">Restart the hunt?</strong>
+      <p>This will erase your progress.</p>
+      <button id="cancel">Cancel</button>
+      <button id="confirm">Restart</button>
+    </div>
+  </div>
+</section>
+<script type="module" src="./src/game.js"></script>
+</body>
+</html>
