@@ -1,8 +1,12 @@
 # Winter Forge
 
-**ENABLE WEB XR IN CHROME FLAGS:** [chrome://flags/#webxr-incubations](chrome://flags/#webxr-incubations)
+**ENABLE WEB XR IN CHROME FLAGS:** `chrome://flags/#webxr-incubations`
 
-[Cards](https://ayebear.com/scavenger-hunt-2026/cards.pdf) · [State simulator and rule explorer](https://ayebear.com/scavenger-hunt-2026/design.html)
+[Print AR Markers](https://ayebear.com/scavenger-hunt-2026/cards.pdf)
+
+[Play Game On Phone](https://ayebear.com/scavenger-hunt-2026)
+
+[Rule Simulator](https://ayebear.com/scavenger-hunt-2026/design.html)
 
 ## Run on a phone
 
