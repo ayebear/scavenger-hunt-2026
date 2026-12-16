@@ -1,5 +1,7 @@
 # Winter Forge
 
+**ENABLE WEB XR IN CHROME FLAGS:** [chrome://flags/#webxr-incubations](chrome://flags/#webxr-incubations)
+
 [Cards](public/cards.pdf) · [State simulator and rule explorer](design.html)
 
 ## Run on a phone
