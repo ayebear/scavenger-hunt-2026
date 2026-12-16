@@ -2,7 +2,7 @@
 
 **ENABLE WEB XR IN CHROME FLAGS:** [chrome://flags/#webxr-incubations](chrome://flags/#webxr-incubations)
 
-[Cards](public/cards.pdf) · [State simulator and rule explorer](design.html)
+[Cards](https://ayebear.com/scavenger-hunt-2026/cards.pdf) · [State simulator and rule explorer](https://ayebear.com/scavenger-hunt-2026/design.html)
 
 ## Run on a phone
 
@@ -27,7 +27,7 @@ Edit [consts.js](src/consts.js) and reload the game. `OBJECT_SCALES` and `OBJECT
 
 Read location clues directly on the chest. Tap **?** at the bottom left to show or hide move hints below the chest. The discovery order is stone, garden leaf, wood, polished metal, coal dust, gold dust, molten gold and treasure. Burn back to the stone after growing the garden. Strike it with the pickaxe, then burn the wood in the furnace. Water restores the stone shell on bare wood.
 
-Cyan rings indicate contact. Red rings and a short knock mean nothing changed. Separate the objects before trying again. Two left-pointing triangles mark a reversal. To audition the effects, run the development server and open **Feedback** in [design.html](design.html).
+Cyan rings indicate contact. Red rings and a short knock mean nothing changed. Separate the objects before trying again. Two left-pointing triangles mark a reversal. To audition the effects, open **Feedback** in [design.html](https://ayebear.com/scavenger-hunt-2026/design.html).
 
 ### Check performance on the phone
 
@@ -37,7 +37,7 @@ The live camera should be visible before the first card is recognized. For a qui
 
 ## Prepare the hunt
 
-Print [the nine markers](public/cards.pdf) single-sided at **actual size (100%)** on three US Letter sheets. Disable fit-to-page. Measure the outside of a black square before cutting. It should be **4 inches (101.6 mm)** across. Reprint older sets and deploy the matching build together.
+Print [the nine markers](https://ayebear.com/scavenger-hunt-2026/cards.pdf) single-sided at **actual size (100%)** on three US Letter sheets. Disable fit-to-page. Measure the outside of a black square before cutting. It should be **4 inches (101.6 mm)** across. Reprint older sets and deploy the matching build together.
 
 On pages 1 and 2, trim ¼ inch from each side and 1½ inches from the top and bottom. Split the remaining 8-inch square down the middle in both directions. Cut through the middle of each shared black outline. Use the full sheet for page 3.
 
@@ -56,7 +56,7 @@ Use even light without glare. For first recognition, hold each card still and cl
 - `npm test` checks reachable states, reversals, hint progression and contact timing.
 - `npm run test:browser` builds the site and checks the printed markers, the QR code, embedded reference pixels, simulated XR poses, automatic and tap-to-start entry, save and reset. Requires Chromium and Poppler's `pdfinfo`, `pdftoppm` and `pdfimages`. Set `CHROMIUM` if the browser is elsewhere than `/usr/bin/chromium`.
 - `FULL_HUNT=1 npm run test:browser` also plays the 39-move route through a simulated WebXR session. Set `SNAPSHOTS=1` for phone-sized screenshots in `/tmp/forge-*.png`. A physical device is needed to test native recognition, latency and motion.
-- Open the [state simulator](design.html) directly to explore the puzzle without a camera.
+- Open the [state simulator](https://ayebear.com/scavenger-hunt-2026/design.html) directly to explore the puzzle without a camera.
 
 ## Implementation
 

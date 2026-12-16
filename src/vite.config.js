@@ -18,5 +18,15 @@ function certificate(){
   return {key:readFileSync(key),cert:readFileSync(cert)}
 }
 export default ({command})=>({
+  // Keep the simulator's classic scripts usable when opening design.html from disk.
+  plugins:[{
+    name:'publish-simulator',
+    apply:'build',
+    generateBundle(){
+      for(const fileName of ['design.html','src/design.css','src/rules.js','src/graph.js','src/art.js','src/design.js','src/sound.js']){
+        this.emitFile({type:'asset',fileName,source:readFileSync(fileName)})
+      }
+    }
+  }],
   base:'./',server:{https:command==='serve'?certificate():undefined,fs:{deny:['**/.cert/**','**/.env*','**/*.pem','**/.git/**']}}
 })
